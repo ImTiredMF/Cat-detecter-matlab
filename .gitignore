@@ -1,0 +1,28 @@
+# Simulink / MATLAB generated files
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.mex*
+
+# Personal / sample media files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.mp3
+*.ogg
+*.wav
+videos/
+.video_origen_activo.txt
+
+# Archives & docs
+*.zip
+*.rar
+*.pdf
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*~
